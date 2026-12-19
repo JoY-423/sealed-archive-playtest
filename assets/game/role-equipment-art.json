@@ -1,0 +1,523 @@
+{
+  "schemaVersion": 1,
+  "selection": {
+    "weaponBoard": "B",
+    "petBoard": "B"
+  },
+  "weapons": [
+    {
+      "id": "knight-sword",
+      "file": "game/weapons/knight-sword.png",
+      "sourceFile": "weapon-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/weapon-board-B.png",
+      "sourceSha256": "b769fa7c8c999b2c0e9628be3293774637611f20dc73f454a59c3aa05d9d705e",
+      "sourcePanel": [
+        24,
+        0,
+        270,
+        463
+      ],
+      "cutoutBounds": [
+        43,
+        7,
+        241,
+        463
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        95,
+        12,
+        129,
+        296
+      ],
+      "bytes": 52112,
+      "sha256": "15cc1b3563599b66de61a541ed977ffeb3e8660fc88dcba8ce4027d13fc7c2ed",
+      "animation": "static-image-only"
+    },
+    {
+      "id": "scout-rifle",
+      "file": "game/weapons/scout-rifle.png",
+      "sourceFile": "weapon-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/weapon-board-B.png",
+      "sourceSha256": "b769fa7c8c999b2c0e9628be3293774637611f20dc73f454a59c3aa05d9d705e",
+      "sourcePanel": [
+        310,
+        0,
+        304,
+        457
+      ],
+      "cutoutBounds": [
+        17,
+        19,
+        304,
+        448
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        61,
+        12,
+        198,
+        296
+      ],
+      "bytes": 65001,
+      "sha256": "9c3a32c64836a83e0b32700c750fd62d37c27e9ff12453228b5d91fb215cd340",
+      "animation": "static-image-only"
+    },
+    {
+      "id": "robot-turret",
+      "file": "game/weapons/robot-turret.png",
+      "sourceFile": "weapon-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/weapon-board-B.png",
+      "sourceSha256": "b769fa7c8c999b2c0e9628be3293774637611f20dc73f454a59c3aa05d9d705e",
+      "sourcePanel": [
+        615,
+        20,
+        310,
+        437
+      ],
+      "cutoutBounds": [
+        0,
+        70,
+        297,
+        403
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        28,
+        12,
+        264,
+        296
+      ],
+      "bytes": 129810,
+      "sha256": "9409c969ba79f0971d0941b40947c2e27f13fd6f3d6a96957ee30840994f4ee8",
+      "animation": "static-image-only"
+    },
+    {
+      "id": "guardian-shield",
+      "file": "game/weapons/guardian-shield.png",
+      "sourceFile": "weapon-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/weapon-board-B.png",
+      "sourceSha256": "b769fa7c8c999b2c0e9628be3293774637611f20dc73f454a59c3aa05d9d705e",
+      "sourcePanel": [
+        930,
+        0,
+        290,
+        457
+      ],
+      "cutoutBounds": [
+        12,
+        10,
+        276,
+        457
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        72,
+        12,
+        175,
+        296
+      ],
+      "bytes": 102245,
+      "sha256": "b28ea7dea4d947c137f9cb9f88f7ae09250e5ca57e10c40ab54af0093c9a9fc8",
+      "animation": "static-image-only"
+    },
+    {
+      "id": "shadow-daggers",
+      "file": "game/weapons/shadow-daggers.png",
+      "sourceFile": "weapon-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/weapon-board-B.png",
+      "sourceSha256": "b769fa7c8c999b2c0e9628be3293774637611f20dc73f454a59c3aa05d9d705e",
+      "sourcePanel": [
+        1235,
+        35,
+        301,
+        422
+      ],
+      "cutoutBounds": [
+        15,
+        25,
+        255,
+        418
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        69,
+        12,
+        181,
+        296
+      ],
+      "bytes": 62132,
+      "sha256": "91006148d117209195f76b7f88b96af76985b83b3636002b1981bd43f49e0e80",
+      "animation": "static-image-only"
+    },
+    {
+      "id": "ember-flame-staff",
+      "file": "game/weapons/ember-flame-staff.png",
+      "sourceFile": "weapon-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/weapon-board-B.png",
+      "sourceSha256": "b769fa7c8c999b2c0e9628be3293774637611f20dc73f454a59c3aa05d9d705e",
+      "sourcePanel": [
+        24,
+        455,
+        266,
+        569
+      ],
+      "cutoutBounds": [
+        14,
+        0,
+        206,
+        550
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        108,
+        12,
+        103,
+        296
+      ],
+      "bytes": 47051,
+      "sha256": "0a69f4f7941bd58ccc84843a63aedf3374ddef6bcdc510deb6f91d9ca925f598",
+      "animation": "static-image-only"
+    },
+    {
+      "id": "binder-chain-sickle",
+      "file": "game/weapons/binder-chain-sickle.png",
+      "sourceFile": "weapon-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/weapon-board-B.png",
+      "sourceSha256": "b769fa7c8c999b2c0e9628be3293774637611f20dc73f454a59c3aa05d9d705e",
+      "sourcePanel": [
+        310,
+        455,
+        310,
+        569
+      ],
+      "cutoutBounds": [
+        12,
+        36,
+        310,
+        528
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        70,
+        12,
+        179,
+        296
+      ],
+      "bytes": 67310,
+      "sha256": "f0fe979b1ce3a1195bf5f7e5866476e7d7b8bf06261ff108b8eba1cbdbcdb7a6",
+      "animation": "static-image-only"
+    },
+    {
+      "id": "priest-lantern-staff",
+      "file": "game/weapons/priest-lantern-staff.png",
+      "sourceFile": "weapon-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/weapon-board-B.png",
+      "sourceSha256": "b769fa7c8c999b2c0e9628be3293774637611f20dc73f454a59c3aa05d9d705e",
+      "sourcePanel": [
+        650,
+        455,
+        250,
+        569
+      ],
+      "cutoutBounds": [
+        41,
+        16,
+        212,
+        533
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        111,
+        12,
+        98,
+        296
+      ],
+      "bytes": 42838,
+      "sha256": "8793027e753a0ced5cb4487d7e7bc104792a6a6360236a94400ea6b8ec0783ca",
+      "animation": "static-image-only"
+    },
+    {
+      "id": "starfeather-bow",
+      "file": "game/weapons/starfeather-bow.png",
+      "sourceFile": "weapon-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/weapon-board-B.png",
+      "sourceSha256": "b769fa7c8c999b2c0e9628be3293774637611f20dc73f454a59c3aa05d9d705e",
+      "sourcePanel": [
+        920,
+        455,
+        310,
+        569
+      ],
+      "cutoutBounds": [
+        13,
+        0,
+        310,
+        538
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        78,
+        12,
+        163,
+        296
+      ],
+      "bytes": 41910,
+      "sha256": "3b13b386b4ea375aac59148f7f6a2f4d7f291f8d2a82c226728cd60a584af1b7",
+      "animation": "static-image-only"
+    },
+    {
+      "id": "beastwalker-claws",
+      "file": "game/weapons/beastwalker-claws.png",
+      "sourceFile": "weapon-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/weapon-board-B.png",
+      "sourceSha256": "b769fa7c8c999b2c0e9628be3293774637611f20dc73f454a59c3aa05d9d705e",
+      "sourcePanel": [
+        1225,
+        455,
+        311,
+        569
+      ],
+      "cutoutBounds": [
+        0,
+        27,
+        289,
+        511
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        71,
+        12,
+        177,
+        296
+      ],
+      "bytes": 92931,
+      "sha256": "6e86f708eef5a676fc5251baa81dc7fbef869cf5939e7277d143cc4ea961adfa",
+      "animation": "static-image-only"
+    }
+  ],
+  "pets": [
+    {
+      "id": "paper-duck",
+      "file": "game/pets/paper-duck.png",
+      "sourceFile": "pet-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/pet-board-B.png",
+      "sourceSha256": "cc6b13c08653dddeee9befb5c547989ac17f31ccdb064073cabb6bee0a1a6b99",
+      "sourcePanel": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "cutoutBounds": [
+        64,
+        57,
+        460,
+        484
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        22,
+        12,
+        275,
+        296
+      ],
+      "bytes": 119673,
+      "sha256": "e3233afdb379a0f2ad4be7e9b3f3b01c0e09c36c9ee4b2f0287febd2da7a6b17",
+      "animation": "static-image-only"
+    },
+    {
+      "id": "flame-wisp",
+      "file": "game/pets/flame-wisp.png",
+      "sourceFile": "pet-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/pet-board-B.png",
+      "sourceSha256": "cc6b13c08653dddeee9befb5c547989ac17f31ccdb064073cabb6bee0a1a6b99",
+      "sourcePanel": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "cutoutBounds": [
+        49,
+        31,
+        473,
+        512
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        29,
+        12,
+        261,
+        296
+      ],
+      "bytes": 106226,
+      "sha256": "02ac3d862a0748def0384c10e8846b6b9ea500bd268565e14ee228a5f7fdd719",
+      "animation": "static-image-only"
+    },
+    {
+      "id": "rock-rabbit",
+      "file": "game/pets/rock-rabbit.png",
+      "sourceFile": "pet-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/pet-board-B.png",
+      "sourceSha256": "cc6b13c08653dddeee9befb5c547989ac17f31ccdb064073cabb6bee0a1a6b99",
+      "sourcePanel": [
+        1024,
+        0,
+        512,
+        512
+      ],
+      "cutoutBounds": [
+        45,
+        21,
+        416,
+        483
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        41,
+        12,
+        238,
+        296
+      ],
+      "bytes": 141289,
+      "sha256": "ced53731b6efcc7029306ca4db2b067e0bec597196dd875746b7142df46d6bc8",
+      "animation": "static-image-only"
+    },
+    {
+      "id": "sprout",
+      "file": "game/pets/sprout.png",
+      "sourceFile": "pet-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/pet-board-B.png",
+      "sourceSha256": "cc6b13c08653dddeee9befb5c547989ac17f31ccdb064073cabb6bee0a1a6b99",
+      "sourcePanel": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "cutoutBounds": [
+        66,
+        0,
+        512,
+        451
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        13,
+        12,
+        293,
+        296
+      ],
+      "bytes": 125390,
+      "sha256": "b524d745a979041d9cbd4d081dd2ad9535f86aec0e7fdb30935e26708d27112f",
+      "animation": "static-image-only"
+    },
+    {
+      "id": "red-tail",
+      "file": "game/pets/red-tail.png",
+      "sourceFile": "pet-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/pet-board-B.png",
+      "sourceSha256": "cc6b13c08653dddeee9befb5c547989ac17f31ccdb064073cabb6bee0a1a6b99",
+      "sourcePanel": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "cutoutBounds": [
+        0,
+        0,
+        500,
+        448
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        12,
+        43,
+        296,
+        265
+      ],
+      "bytes": 152117,
+      "sha256": "7693c72ffdfe31b4dc9f2a631c7d18f03ae3ced5f2f36231699b9eec3d9ec12d",
+      "animation": "static-image-only"
+    },
+    {
+      "id": "ghost-lantern",
+      "file": "game/pets/ghost-lantern.png",
+      "sourceFile": "pet-board-B.png",
+      "sourceReference": "docs/art-reference/m013-selected-concepts/pet-board-B.png",
+      "sourceSha256": "cc6b13c08653dddeee9befb5c547989ac17f31ccdb064073cabb6bee0a1a6b99",
+      "sourcePanel": [
+        1024,
+        512,
+        512,
+        512
+      ],
+      "cutoutBounds": [
+        56,
+        0,
+        444,
+        462
+      ],
+      "canvasSize": [
+        320,
+        320
+      ],
+      "contentBounds": [
+        35,
+        12,
+        249,
+        296
+      ],
+      "bytes": 114917,
+      "sha256": "b86db5cee20ba60908453b8924940ee0295625a92f2b5afbc8e1b0e320ede146",
+      "animation": "static-image-only"
+    }
+  ]
+}

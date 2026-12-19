@@ -1,0 +1,844 @@
+{
+  "schemaVersion": 1,
+  "id": "floor.dragon",
+  "assets": [
+    {
+      "id": "enemy.dragon.lantern-gnawer",
+      "type": "monster",
+      "file": "game/enemies/lantern-gnawer.png",
+      "width": 512,
+      "height": 512,
+      "cell": [
+        256,
+        256
+      ],
+      "columns": 2,
+      "rows": 2,
+      "frameCount": 4,
+      "frameMs": [
+        180,
+        180,
+        700,
+        260
+      ],
+      "anchor": [
+        0.5,
+        0.9
+      ],
+      "scale": 0.5,
+      "facing": "right",
+      "blend": "source-over",
+      "sha256": "88a0dd295bd30cebb9cbbc3ef13ee000a022a47a481ba9621fac8966f778fd16",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-22",
+        "original": "docs/art-reference/stage-b-generated/lantern-gnawer-source.png",
+        "sha256": "b375dbb4159a26b702adbd50e1152710abf4e12d2183568bdad9d972bb470780",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          },
+          {
+            "file": "docs/art-reference/地牢怪物候选图-v1/F-东方龙脉山门-怪物阵容.png",
+            "sha256": "71aabc50e7950272e54a3fc6cb9523574ee04bee16db5810b7a61f4237ad8230"
+          }
+        ]
+      },
+      "states": {
+        "move": [
+          0,
+          1
+        ],
+        "windup": [
+          2
+        ],
+        "attack": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "room.dragon.first.background",
+      "type": "background",
+      "file": "game/rooms/dragon-first-background.png",
+      "width": 1672,
+      "height": 941,
+      "cell": [
+        1672,
+        941
+      ],
+      "columns": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "frameMs": [
+        1000
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "scale": 1,
+      "facing": "none",
+      "blend": "source-over",
+      "sha256": "4047ac8af75a49b0ffe5569d54b8230094e6ae87955a3c7db1ea9c87ec42f530",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-23",
+        "original": "docs/art-reference/stage-b-generated/room-background-v3-source.png",
+        "sha256": "99b065bbe958186167b763cf413798e3531fec4f89e3f661b843ee08f2493ab1",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prop.dragon.stone-platform",
+      "type": "prop",
+      "file": "game/rooms/dragon-stone-platform.png",
+      "width": 512,
+      "height": 300,
+      "cell": [
+        512,
+        300
+      ],
+      "columns": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "frameMs": [
+        1000
+      ],
+      "anchor": [
+        0.5,
+        0.9
+      ],
+      "scale": 1,
+      "facing": "none",
+      "blend": "source-over",
+      "sha256": "489149e78ec62c31f90dd1289e0a792662823586f9b510a0f352819955087976",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-22",
+        "original": "docs/art-reference/stage-b-generated/stone-platform-source.png",
+        "sha256": "2e33eeaccd4d0b226e64038436519748c511183fea9d5ff2e6e67313c1b4a84c",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          }
+        ]
+      },
+      "footprint": [
+        10,
+        50,
+        492,
+        242
+      ]
+    },
+    {
+      "id": "prop.dragon.archive-chest",
+      "type": "prop",
+      "file": "game/rooms/dragon-archive-chest.png",
+      "width": 400,
+      "height": 368,
+      "cell": [
+        400,
+        368
+      ],
+      "columns": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "frameMs": [
+        1000
+      ],
+      "anchor": [
+        0.5,
+        0.9
+      ],
+      "scale": 1,
+      "facing": "none",
+      "blend": "source-over",
+      "sha256": "5cb097ea532f92547b2ca9469e049520d5fbe8f09596ffb43701c036e06cfdc4",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-22",
+        "original": "docs/art-reference/stage-b-generated/archive-chest-source.png",
+        "sha256": "eb512332f8fee0c1ba37ee8fedfc15af4a63c7153b7b6130af40c6847da6afa4",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          }
+        ]
+      },
+      "footprint": [
+        9,
+        107,
+        382,
+        252
+      ]
+    },
+    {
+      "id": "prop.dragon.vermilion-gate",
+      "type": "prop",
+      "file": "game/rooms/dragon-vermilion-gate.png",
+      "width": 400,
+      "height": 280,
+      "cell": [
+        400,
+        280
+      ],
+      "columns": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "frameMs": [
+        1000
+      ],
+      "anchor": [
+        0.5,
+        0.9
+      ],
+      "scale": 1,
+      "facing": "none",
+      "blend": "source-over",
+      "sha256": "adbc19502a33be2891a9dd6e7d961ccb4d7d7fc7bd1e0ef4c2ecd5e6ff5d2cad",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-22",
+        "original": "docs/art-reference/stage-b-generated/vermilion-gate-source.png",
+        "sha256": "43b5e3ce4522f1db72ca06651b24dc0cc7086db35a8fe52469f17d5da74fa0d4",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vfx.ember.fire-rain",
+      "type": "vfx",
+      "file": "game/vfx/ember-fire-rain.png",
+      "width": 2048,
+      "height": 256,
+      "cell": [
+        256,
+        256
+      ],
+      "columns": 8,
+      "rows": 1,
+      "frameCount": 8,
+      "frameMs": [
+        100,
+        100,
+        125,
+        125,
+        150,
+        150,
+        150,
+        150
+      ],
+      "anchor": [
+        0.5,
+        0.8
+      ],
+      "scale": 1,
+      "facing": "none",
+      "blend": "lighter",
+      "sha256": "5a62fdc15bb537c2ec2303490d7ec592e84a5adf3792d374b73eb71705cab054",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-23",
+        "original": "docs/art-reference/stage-b-generated/ember-fire-rain-v2-source.png",
+        "sha256": "e6f1fc3b08d26dc8ba4c69fccdd133515eb9a1a6ed5627cc963fbb5d8417bd59",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          },
+          {
+            "file": "docs/art-reference/八职业技能特效评审-v1/06-灰烬术士-焚页火雨.png",
+            "sha256": "519ecbf6c518f3e6f94c31b85f52f60470d63081b6d4d6b7cd9d8908e19a1d79"
+          }
+        ]
+      }
+    },
+    {
+      "id": "room.dragon.gallery.background",
+      "type": "background",
+      "file": "game/rooms/dragon-gallery-background.png",
+      "width": 1672,
+      "height": 941,
+      "cell": [
+        1672,
+        941
+      ],
+      "columns": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "frameMs": [
+        1000
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "scale": 1,
+      "facing": "none",
+      "blend": "source-over",
+      "sha256": "90aaa72201e7a1037e56c8cdddd195b76e451bf2073cb020f832c1d714c29b04",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-23",
+        "original": "docs/art-reference/floor1-generated/room-gallery-source.png",
+        "sha256": "c8f801c3118d75a458ffe03b2eef06ccc163df6aba0a3605cbd6940a5a1ef1b0",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          }
+        ]
+      }
+    },
+    {
+      "id": "room.dragon.ritual.background",
+      "type": "background",
+      "file": "game/rooms/dragon-ritual-background.png",
+      "width": 1672,
+      "height": 941,
+      "cell": [
+        1672,
+        941
+      ],
+      "columns": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "frameMs": [
+        1000
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "scale": 1,
+      "facing": "none",
+      "blend": "source-over",
+      "sha256": "4d05457e2d749df6dfacf1fcee32ad3738671c4a8606dc96d5ddee96a105bf24",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-23",
+        "original": "docs/art-reference/floor1-generated/room-ritual-source.png",
+        "sha256": "b7fb2cfd8d8128989ec4571c0611b153183c416d6c1678f0230b964a1797d79e",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          }
+        ]
+      }
+    },
+    {
+      "id": "room.dragon.warden.background",
+      "type": "background",
+      "file": "game/rooms/dragon-warden-background.png",
+      "width": 1672,
+      "height": 941,
+      "cell": [
+        1672,
+        941
+      ],
+      "columns": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "frameMs": [
+        1000
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "scale": 1,
+      "facing": "none",
+      "blend": "source-over",
+      "sha256": "c588ce60cbb821dedfcf258175476720881527e940b82910bad7c434f27f53be",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-23",
+        "original": "docs/art-reference/floor1-generated/room-warden-source.png",
+        "sha256": "cb5d25e0db9a169267972138ad34e762334dfdb065e29d1012fd26f188c8ee78",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          }
+        ]
+      }
+    },
+    {
+      "id": "room.dragon.qilin.background",
+      "type": "background",
+      "file": "game/rooms/dragon-qilin-background.png",
+      "width": 1672,
+      "height": 941,
+      "cell": [
+        1672,
+        941
+      ],
+      "columns": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "frameMs": [
+        1000
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "scale": 1,
+      "facing": "none",
+      "blend": "source-over",
+      "sha256": "55bc9bf84546671648b581419df55724f1a7f665080dce07384e0e3a3f88447b",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-23",
+        "original": "docs/art-reference/floor1-generated/room-qilin-source.png",
+        "sha256": "b4ae0c69fe88f20c268b84e19d3d9f50634a810a3d31e4c264bc31fbcc2c610b",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boss.dragon.ink-vein-qilin",
+      "type": "boss",
+      "file": "game/bosses/ink-vein-qilin.png",
+      "width": 1536,
+      "height": 1024,
+      "cell": [
+        512,
+        512
+      ],
+      "columns": 3,
+      "rows": 2,
+      "frameCount": 6,
+      "frameMs": [
+        500,
+        500,
+        1000,
+        260,
+        1000,
+        260
+      ],
+      "anchor": [
+        0.5,
+        0.875
+      ],
+      "scale": 0.5625,
+      "facing": "right",
+      "blend": "source-over",
+      "sha256": "b193520ad63c047f074e9cba04420cfacc6e0a635c879a9c6c7dadd920e2a6f5",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-23",
+        "original": "docs/art-reference/floor1-generated/qilin-v2-source.png",
+        "sha256": "ef05ae0fedb822874de4b7926d0f0b9d6fd04188d68cb2efc622914cea6257dc",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          },
+          {
+            "file": "docs/art-reference/地牢怪物候选图-v1/F-东方龙脉山门-怪物阵容.png",
+            "sha256": "71aabc50e7950272e54a3fc6cb9523574ee04bee16db5810b7a61f4237ad8230"
+          }
+        ]
+      },
+      "states": {
+        "idle": [
+          0,
+          1
+        ],
+        "stampWindup": [
+          2
+        ],
+        "stampAttack": [
+          3
+        ],
+        "pagesWindup": [
+          4
+        ],
+        "pagesAttack": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "prop.dragon.ritual-stele",
+      "type": "prop",
+      "file": "game/rooms/dragon-ritual-stele.png",
+      "width": 434,
+      "height": 448,
+      "cell": [
+        434,
+        448
+      ],
+      "columns": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "frameMs": [
+        1000
+      ],
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "scale": 1,
+      "facing": "none",
+      "blend": "source-over",
+      "sha256": "2e895ea884a65c4342e0157676aa2bd543f0fa7e1ca42ab4e77390faf2ff259d",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-23",
+        "original": "docs/art-reference/floor1-generated/ritual-stele-source.png",
+        "sha256": "09784f588b5fd83c17baf12e919663fc417f3b85d448fbabe823f296fd09e336",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          }
+        ]
+      },
+      "footprint": [
+        12,
+        190,
+        410,
+        240
+      ]
+    },
+    {
+      "id": "prop.dragon.narrow-chest",
+      "type": "prop",
+      "file": "game/rooms/dragon-narrow-chest.png",
+      "width": 240,
+      "height": 452,
+      "cell": [
+        240,
+        452
+      ],
+      "columns": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "frameMs": [
+        1000
+      ],
+      "anchor": [
+        0.5,
+        0.98
+      ],
+      "scale": 1,
+      "facing": "none",
+      "blend": "source-over",
+      "sha256": "63faa553fa70c8ca2cb67e085f83b8a36e10e3afdc21e8ae163ffe6cafb1aa60",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-23",
+        "original": "docs/art-reference/floor1-generated/narrow-chest-source.png",
+        "sha256": "ba7ec60b7de001cc87e9034388eed720315ff60edfb2323b35ad9f075a626805",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          }
+        ]
+      },
+      "footprint": [
+        8,
+        172,
+        224,
+        272
+      ]
+    },
+    {
+      "id": "prop.dragon.forge",
+      "type": "prop",
+      "file": "game/rooms/dragon-forge.png",
+      "width": 440,
+      "height": 420,
+      "cell": [
+        440,
+        420
+      ],
+      "columns": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "frameMs": [
+        1000
+      ],
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "scale": 0.3,
+      "facing": "none",
+      "blend": "source-over",
+      "sha256": "f3e2d7ad748f4f0b57ce57c0a6229fb1f84daac71dc73ba6b8ff66a4e693f2cd",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-23",
+        "original": "docs/art-reference/floor1-generated/forge-source.png",
+        "sha256": "8a9d891a840d00f850cd0ba8cfba58453f64c7e80f24749c50d3207b0fc1e47a",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          }
+        ]
+      },
+      "footprint": [
+        12,
+        220,
+        416,
+        188
+      ]
+    },
+    {
+      "id": "prop.dragon.supply-stall",
+      "type": "prop",
+      "file": "game/rooms/dragon-supply-stall.png",
+      "width": 400,
+      "height": 454,
+      "cell": [
+        400,
+        454
+      ],
+      "columns": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "frameMs": [
+        1000
+      ],
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "scale": 0.32,
+      "facing": "none",
+      "blend": "source-over",
+      "sha256": "647ac22a7a9b95ec7c5c7e65092351ee31dc5c5130208047a3dc1b8d8de5e4f3",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-23",
+        "original": "docs/art-reference/floor1-generated/supply-stall-source.png",
+        "sha256": "eb1c6be013d3c7843de06d2dffd18808496c53bea5cd580e5cfdc67f0fddbc46",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          }
+        ]
+      },
+      "footprint": [
+        20,
+        270,
+        360,
+        172
+      ]
+    },
+    {
+      "id": "prop.dragon.seal-altar",
+      "type": "prop",
+      "file": "game/rooms/dragon-seal-altar.png",
+      "width": 480,
+      "height": 360,
+      "cell": [
+        480,
+        360
+      ],
+      "columns": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "frameMs": [
+        1000
+      ],
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "scale": 1,
+      "facing": "none",
+      "blend": "source-over",
+      "sha256": "e4be82a0c935721ad5e5834193299f8f9845df0da92bcb9160e484dcba53cbea",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-23",
+        "original": "docs/art-reference/floor1-generated/seal-altar-source.png",
+        "sha256": "f2dabda2db636149f798b1f5aaeae1f4e0c56b84feb86cd156603c67fc0423ac",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          }
+        ]
+      },
+      "footprint": [
+        12,
+        110,
+        456,
+        238
+      ]
+    },
+    {
+      "id": "prop.dragon.pit-rim",
+      "type": "prop",
+      "file": "game/rooms/dragon-pit-rim.png",
+      "width": 128,
+      "height": 192,
+      "cell": [
+        128,
+        192
+      ],
+      "columns": 1,
+      "rows": 1,
+      "frameCount": 1,
+      "frameMs": [
+        1000
+      ],
+      "anchor": [
+        0.5,
+        0.9
+      ],
+      "scale": 1,
+      "facing": "none",
+      "blend": "source-over",
+      "sha256": "a59286e786fafa806ed5b8908213e3b31c35e64c147371c4d77b7f60e325eae7",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-23",
+        "original": "docs/art-reference/floor1-generated/pit-rim-source.png",
+        "sha256": "b30d1fa7ca30642af06f4746a16dc2fa87b4f988d35b6600b1ebc7f659f6756d",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          }
+        ]
+      },
+      "footprint": [
+        25,
+        20,
+        81,
+        145
+      ]
+    },
+    {
+      "id": "enemy.dragon.vermillion-moth",
+      "type": "monster",
+      "file": "game/enemies/vermillion-moth.png",
+      "width": 512,
+      "height": 512,
+      "cell": [
+        256,
+        256
+      ],
+      "columns": 2,
+      "rows": 2,
+      "frameCount": 4,
+      "frameMs": [
+        180,
+        180,
+        600,
+        260
+      ],
+      "anchor": [
+        0.5,
+        0.8984375
+      ],
+      "scale": 0.72,
+      "facing": "right",
+      "blend": "source-over",
+      "sha256": "acb8840c9f7bdeec9d216a04706bf07377f2426ebefbadbb7c5a761c5d1f5f8c",
+      "source": {
+        "tool": "built-in image_gen; model version not exposed",
+        "date": "2026-10-24",
+        "original": "docs/art-reference/floor1-complete-20261024/vermillion-moth-source.png",
+        "sha256": "ede129de11f9965baa04ef9bfcee4848f7696300b40a30ff6d4fb1a802fc5651",
+        "references": [
+          {
+            "file": "docs/art-reference/floor1-complete-20261024/approved-roster.png",
+            "sha256": "71aabc50e7950272e54a3fc6cb9523574ee04bee16db5810b7a61f4237ad8230"
+          }
+        ]
+      },
+      "states": {
+        "move": [
+          0,
+          1
+        ],
+        "windup": [
+          2
+        ],
+        "attack": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "enemy.dragon.gate-warden",
+      "type": "monster",
+      "file": "game/enemies/gate-warden.png",
+      "width": 512,
+      "height": 512,
+      "cell": [
+        256,
+        256
+      ],
+      "columns": 2,
+      "rows": 2,
+      "frameCount": 4,
+      "frameMs": [
+        180,
+        180,
+        700,
+        260
+      ],
+      "anchor": [
+        0.5,
+        0.8984375
+      ],
+      "scale": 0.85,
+      "facing": "right",
+      "blend": "source-over",
+      "sha256": "3f24891341b2369bab3d1dc657c56517a3504d333b328f174fed503a35eb2610",
+      "source": {
+        "tool": "built-in image_gen; model version not exposed",
+        "date": "2026-10-24",
+        "original": "docs/art-reference/floor1-complete-20261024/gate-warden-source.png",
+        "sha256": "451579c32b58f5657429af6bcba95230541ae5657f4050021567c3ac9fbe506c",
+        "references": [
+          {
+            "file": "docs/art-reference/floor1-complete-20261024/approved-roster.png",
+            "sha256": "71aabc50e7950272e54a3fc6cb9523574ee04bee16db5810b7a61f4237ad8230"
+          }
+        ]
+      },
+      "states": {
+        "move": [
+          0,
+          1
+        ],
+        "windup": [
+          2
+        ],
+        "attack": [
+          3
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "enemy.crystal-mite-approved-a",
+  "file": "game/enemies/crystal-mite-a-pilot.png",
+  "frameCount": 1,
+  "cell": [512, 384],
+  "anchor": [0.5, 0.9375],
+  "width": 180,
+  "facing": "right",
+  "blend": "source-over",
+  "authoredStates": ["idle"],
+  "missingAuthoredStates": ["move", "windup", "attack", "hit", "death"],
+  "source": "docs/art-reference/restoration-pilot-20261025/crystal-mite-approved-a.jpg",
+  "sourceSha256": "1450de90f9630e0624965466baa20a6b7ad9b8b8639cc51406e7f2a8406cc399",
+  "sha256": "d3837192ab884d183fa6ecd24017fa7e8998870ad076ef28e95a14a70a1aace0",
+  "processing": "Original RGB retained; seeded segmentation alpha; uniform resampling and transparent padding. Not an authored animation."
+}

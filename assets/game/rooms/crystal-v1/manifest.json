@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "crystal-modular-v1",
+  "floorIndex": 1,
+  "status": "sample-awaiting-visual-approval",
+  "source": "docs/art-reference/modular-crystal-20261025/generated-sheet.png",
+  "reference": "src/static/assets/floor-maps/crystal-map.jpg",
+  "sourceSha256": "62709e425da3fdb71473afbe18bcd1be2e7a57cc6c0a48e740fb9ff4c95fbbe5",
+  "tileWorldSize": 128,
+  "assets": {
+    "floor-0": {
+      "file": "game/rooms/crystal-v1/floor-0.webp",
+      "width": 256,
+      "height": 256,
+      "sourceRect": [
+        5,
+        5,
+        309,
+        309
+      ],
+      "sha256": "9f652236f5abd90ff045deabb86bd09b9ffdf723a50655c27312c5c7679ba979"
+    },
+    "floor-1": {
+      "file": "game/rooms/crystal-v1/floor-1.webp",
+      "width": 256,
+      "height": 256,
+      "sourceRect": [
+        319,
+        5,
+        622,
+        309
+      ],
+      "sha256": "814bd18aecaeb687368fdfe64819cd1313aac3de51dae94a82067e44a670256e"
+    },
+    "floor-2": {
+      "file": "game/rooms/crystal-v1/floor-2.webp",
+      "width": 256,
+      "height": 256,
+      "sourceRect": [
+        632,
+        5,
+        935,
+        309
+      ],
+      "sha256": "92a69eda72746cea58a105a1f735659e354c6d2657743c5430a2c0a26aa27f89"
+    },
+    "floor-3": {
+      "file": "game/rooms/crystal-v1/floor-3.webp",
+      "width": 256,
+      "height": 256,
+      "sourceRect": [
+        945,
+        5,
+        1249,
+        309
+      ],
+      "sha256": "c72281aa8e615191d7f22cff80c880d68e44239fbcd2c8279174c41f845c1900"
+    },
+    "wall-n": {
+      "file": "game/rooms/crystal-v1/wall-n.png",
+      "width": 288,
+      "height": 144,
+      "sourceRect": [
+        5,
+        319,
+        309,
+        622
+      ],
+      "sha256": "c539d8758ed3ab8679fde723159847c9a7de665e6261312ffc1d470a6b71d368"
+    },
+    "wall-w": {
+      "file": "game/rooms/crystal-v1/wall-w.png",
+      "width": 124,
+      "height": 288,
+      "sourceRect": [
+        319,
+        319,
+        622,
+        622
+      ],
+      "sha256": "7c482e4d23e24235951f7958d63b25c25910350d178b5be7ae2294270ec021c3"
+    },
+    "corner-nw": {
+      "file": "game/rooms/crystal-v1/corner-nw.png",
+      "width": 288,
+      "height": 285,
+      "sourceRect": [
+        632,
+        319,
+        935,
+        622
+      ],
+      "sha256": "f9607c0b59d3d16762f811c8bcf3c0cb8e0d65076db2e424866c3713d29ffa2a"
+    },
+    "obstacle": {
+      "file": "game/rooms/crystal-v1/obstacle.png",
+      "width": 253,
+      "height": 247,
+      "sourceRect": [
+        945,
+        319,
+        1249,
+        622
+      ],
+      "sha256": "89e8fd049ddc57083b818eceb91e52c913501aff587a18b566c9532f111e8854"
+    },
+    "door-open": {
+      "file": "game/rooms/crystal-v1/door-open.png",
+      "width": 288,
+      "height": 258,
+      "sourceRect": [
+        5,
+        632,
+        309,
+        935
+      ],
+      "sha256": "64f022df2a37f6fe3c0be44626b58905668300b8f23d7ba8fecd956ee52ae7a2"
+    },
+    "door-closed": {
+      "file": "game/rooms/crystal-v1/door-closed.png",
+      "width": 288,
+      "height": 259,
+      "sourceRect": [
+        319,
+        632,
+        622,
+        935
+      ],
+      "sha256": "be7cce08397da38f69f125611a22426452a30e8b079e02e1c3508a8b0614911e"
+    },
+    "door-locked": {
+      "file": "game/rooms/crystal-v1/door-locked.png",
+      "width": 288,
+      "height": 259,
+      "sourceRect": [
+        632,
+        632,
+        935,
+        935
+      ],
+      "sha256": "6684e4eddac236adf99140257e099a081714fdd59326ccf0f2c918ea9d04cc48"
+    },
+    "crystals": {
+      "file": "game/rooms/crystal-v1/crystals.png",
+      "width": 248,
+      "height": 244,
+      "sourceRect": [
+        945,
+        632,
+        1249,
+        935
+      ],
+      "sha256": "e42e96d215479e537f237de4e988c6c6e678dda66c8b3e57b33be2f37cc16cf1"
+    },
+    "lamp": {
+      "file": "game/rooms/crystal-v1/lamp.png",
+      "width": 172,
+      "height": 279,
+      "sourceRect": [
+        5,
+        945,
+        309,
+        1249
+      ],
+      "sha256": "239e7c9417988eb04ea263c864cc2b2e879df76185891de3f2d488e688ce1bef"
+    },
+    "chest": {
+      "file": "game/rooms/crystal-v1/chest.png",
+      "width": 239,
+      "height": 192,
+      "sourceRect": [
+        319,
+        945,
+        622,
+        1249
+      ],
+      "sha256": "4c89364cffa6bcd67ba1436d946373ad4e18484078fa709809e09b03d78c3bdd"
+    },
+    "forge": {
+      "file": "game/rooms/crystal-v1/forge.png",
+      "width": 234,
+      "height": 177,
+      "sourceRect": [
+        632,
+        945,
+        935,
+        1249
+      ],
+      "sha256": "c3f16dcb10d2a4e744ca08f0c9953c77f9b438c8a49d9cf616d2bd899db66a66"
+    },
+    "supply": {
+      "file": "game/rooms/crystal-v1/supply.png",
+      "width": 286,
+      "height": 276,
+      "sourceRect": [
+        945,
+        945,
+        1249,
+        1249
+      ],
+      "sha256": "0d012a23673bba3019914c7f4895288c93329983959b23b1d7fc1ba0a25be50d"
+    }
+  },
+  "knownDifferences": [
+    "Source reference is an angled whole-floor concept; modules adapt it to orthographic gameplay.",
+    "No animated waterfall or mine rail module yet.",
+    "Generated output 1254x1254 differs from requested 2048; actual crop bounds are recorded.",
+    "Gate rotations on side doors rotate the static sprite; dedicated directional gate art is not supplied.",
+    "Floor edges are cross-blended from the generated pixels to make adjacent variants compatible."
+  ]
+}

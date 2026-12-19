@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "roles": {
+    "knight": {
+      "file": "fx/combat/knight.png",
+      "columns": 4,
+      "rows": 2,
+      "cell": 256,
+      "frames": 8,
+      "blend": "lighter",
+      "sha256": "c29510b18bd67b7ec993b5f875de5c891d6fc58be21194c70c2a24df42111755"
+    },
+    "scout": {
+      "file": "fx/combat/scout.png",
+      "columns": 4,
+      "rows": 2,
+      "cell": 256,
+      "frames": 8,
+      "blend": "lighter",
+      "sha256": "275ab74c89f7972d8522e67d628069486865ba571743422cb19e7bef0bf4668b"
+    },
+    "robot": {
+      "file": "fx/combat/robot.png",
+      "columns": 4,
+      "rows": 2,
+      "cell": 256,
+      "frames": 8,
+      "blend": "lighter",
+      "sha256": "e2b4ad7dc7b04d2eed5fd394a7bd30b83ae496a4acf15d223f25e888d33b9d2d"
+    },
+    "guardian": {
+      "file": "fx/combat/guardian.png",
+      "columns": 4,
+      "rows": 2,
+      "cell": 256,
+      "frames": 8,
+      "blend": "lighter",
+      "sha256": "b144f5480f9e391359ae9e3fd9e6a756fd38546631987aa4a24000f12f321055"
+    },
+    "shadow": {
+      "file": "fx/combat/shadow.png",
+      "columns": 4,
+      "rows": 2,
+      "cell": 256,
+      "frames": 8,
+      "blend": "lighter",
+      "sha256": "bec81f1b405d0d28aeb5a303fa14ac79441d4cfd7b7ac4f13d183d0015b385d2"
+    },
+    "ember": {
+      "file": "fx/combat/ember.png",
+      "columns": 4,
+      "rows": 2,
+      "cell": 256,
+      "frames": 8,
+      "blend": "lighter",
+      "sha256": "5148a77ddb8b1cfd5f24d9142c6ff8c2c3bd68d54f755a2445b7567aeb4da40b"
+    },
+    "binder": {
+      "file": "fx/combat/binder.png",
+      "columns": 4,
+      "rows": 2,
+      "cell": 256,
+      "frames": 8,
+      "blend": "lighter",
+      "sha256": "d6d0fc83a35e802186cb35af05fcd8637619db2a921f59c032cf7a489bc35fec"
+    },
+    "priest": {
+      "file": "fx/combat/priest.png",
+      "columns": 4,
+      "rows": 2,
+      "cell": 256,
+      "frames": 8,
+      "blend": "lighter",
+      "sha256": "e307667e1c84ed1e1c0c828e9631290cda196f539d8db06fe7c391fd5375d9b8"
+    },
+    "starfeather": {
+      "file": "fx/combat/starfeather.png",
+      "columns": 4,
+      "rows": 2,
+      "cell": 256,
+      "frames": 8,
+      "blend": "lighter",
+      "projectile": {
+        "frame": 2,
+        "anchor": [0.91796875, 0.5390625],
+        "meaning": "arrowhead-at-collision-centre",
+        "sourcePoint": [235, 138]
+      },
+      "sha256": "bd3177e4e14663469bb0187aace9706f2139f6f6f46e8ca2ba462beca6aa61fe"
+    },
+    "beastwalker": {
+      "file": "fx/combat/beastwalker.png",
+      "columns": 4,
+      "rows": 2,
+      "cell": 256,
+      "frames": 8,
+      "blend": "lighter",
+      "sha256": "a7909546934e07f393276507d0404a264590f66086683825eb44ccbfe99b1a50"
+    }
+  },
+  "barrier": {
+    "file": "fx/combat/guardian-barrier.png",
+    "columns": 4,
+    "rows": 2,
+    "cell": 256,
+    "frames": 8,
+    "blend": "lighter",
+    "sha256": "0fb6827ed5ed0f470da4c5cd823146fc7e2a09ed400aee39781225b6e2104e8d"
+  }
+}

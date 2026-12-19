@@ -1,0 +1,949 @@
+{
+  "schemaVersion": 1,
+  "note": "All floors share one sprite renderer. Static cutouts are not animations.",
+  "floors": [
+    {
+      "id": "dragon",
+      "levelIndex": 0,
+      "aliases": {
+        "bookbeast": "lantern-gnawer",
+        "wraith": "vermillion-moth",
+        "inkhound": "lantern-gnawer"
+      },
+      "encounter": "bound-volume",
+      "boss": "qilin"
+    },
+    {
+      "id": "crystal",
+      "levelIndex": 1,
+      "aliases": {
+        "bookbeast": "crystal-mite",
+        "wraith": "echo-bat",
+        "inkhound": "quartz-snail"
+      },
+      "encounter": "crystal-salamander",
+      "boss": "prism-salamander"
+    },
+    {
+      "id": "tide",
+      "levelIndex": 2,
+      "aliases": {
+        "bookbeast": "barnacle-crab",
+        "wraith": "drowned-lantern",
+        "inkhound": "tide-eel"
+      },
+      "encounter": "tide-leviathan",
+      "boss": "pearl-leviathan"
+    },
+    {
+      "id": "cinder",
+      "levelIndex": 3,
+      "aliases": {
+        "bookbeast": "ash-imp",
+        "wraith": "rivet-beetle",
+        "inkhound": "ember-hound"
+      },
+      "encounter": "ember-engine",
+      "boss": "cinder-titan"
+    },
+    {
+      "id": "sky",
+      "levelIndex": 4,
+      "aliases": {
+        "bookbeast": "cloud-stepper",
+        "wraith": "gust-spirit",
+        "inkhound": "paper-kite"
+      },
+      "encounter": "eclipse-priest",
+      "boss": "storm-crane"
+    }
+  ],
+  "creatures": {
+    "crystal-mite": {
+      "id": "creature.crystal-mite",
+      "file": "game/enemies/crystal-mite-a-pilot.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 180,
+      "status": "static-source-cutout",
+      "floor": 2,
+      "selection": "A",
+      "source": "outputs/floors-2-5-concepts-20261024/images/crystal-mite-A.jpg",
+      "sourceSha256": "1450de90f9630e0624965466baa20a6b7ad9b8b8639cc51406e7f2a8406cc399",
+      "sourceRect": null,
+      "sha256": "d3837192ab884d183fa6ecd24017fa7e8998870ad076ef28e95a14a70a1aace0"
+    },
+    "echo-bat": {
+      "id": "creature.echo-bat",
+      "file": "game/selected-creatures/echo-bat.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 180,
+      "status": "static-source-cutout",
+      "floor": 2,
+      "selection": "A",
+      "source": "outputs/floors-2-5-concepts-20261024/images/echo-bat-A.jpg",
+      "sourceSha256": "ac336f9a49a1efa3fbb9e408ecc4416393fb1cfe2b641399482ec8263eb03107",
+      "sourceRect": null,
+      "sha256": "163394c38496cba4baba66523d183d20ae041e8ed853cc798ee5320971291f96"
+    },
+    "quartz-snail": {
+      "id": "creature.quartz-snail",
+      "file": "game/selected-creatures/quartz-snail.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 180,
+      "status": "static-source-cutout",
+      "floor": 2,
+      "selection": "C",
+      "source": "outputs/floors-2-5-concepts-20261024/images/quartz-snail-C.jpg",
+      "sourceSha256": "51b5dba4e8b4fc10285456beea6163a66276e19da4073177ebfd74dc3e0ce20b",
+      "sourceRect": null,
+      "sha256": "53cd916741c7b9968d4dd260be007cff41bcd2648dfa0225e6788e9aab3b9cca"
+    },
+    "prism-sentinel": {
+      "id": "creature.prism-sentinel",
+      "file": "game/selected-creatures/prism-sentinel.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 215,
+      "status": "static-source-cutout",
+      "floor": 2,
+      "selection": "C",
+      "source": "outputs/floors-2-5-concepts-20261024/images/prism-sentinel-C.jpg",
+      "sourceSha256": "3b3f8e9d456c6c8755d0fee9fdc746e1c8639d4db8728814f45252ff43a3d310",
+      "sourceRect": null,
+      "sha256": "4332cd5db4cc320121375f9019eb15aa0cef979550e8f077a0fd3bacecc8151f"
+    },
+    "prism-salamander": {
+      "id": "creature.prism-salamander",
+      "file": "game/selected-creatures/prism-salamander.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 300,
+      "status": "static-source-cutout",
+      "floor": 2,
+      "selection": "B",
+      "source": "outputs/floors-2-5-concepts-20261024/images/prism-salamander-B.jpg",
+      "sourceSha256": "159394dc26989b0298b265ad98b03131bf73dd418cd270fcd67840ad775dc955",
+      "sourceRect": null,
+      "sha256": "b84ad0ed95a0082ab387010e734053e3716ed8af00100b8215c18fa4dbad7cfb"
+    },
+    "barnacle-crab": {
+      "id": "creature.barnacle-crab",
+      "file": "game/selected-creatures/barnacle-crab.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 180,
+      "status": "static-source-cutout",
+      "floor": 3,
+      "selection": "C",
+      "source": "outputs/floors-2-5-concepts-20261024/images/barnacle-crab-C.jpg",
+      "sourceSha256": "cf43e057a8159fac9ae7ce83c6e62adb5c0348c8f1a8955a4b0b00f4f6525d9c",
+      "sourceRect": null,
+      "sha256": "2d80025aa6e62f03714c7ff5d9d3e6368f18f25fe9b744826999d281b9fea680"
+    },
+    "drowned-lantern": {
+      "id": "creature.drowned-lantern",
+      "file": "game/selected-creatures/drowned-lantern.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 180,
+      "status": "static-source-cutout",
+      "floor": 3,
+      "selection": "A",
+      "source": "outputs/floors-2-5-concepts-20261024/images/drowned-lantern-A.jpg",
+      "sourceSha256": "2eef721e48e44fa17b291a364fd034c0b86e0e533ae66e64064c2bbc126ea9a3",
+      "sourceRect": null,
+      "sha256": "d11852e4ac9146853ca3990e12a495a5a5847fd96053930df3bf1f6320f52d6a"
+    },
+    "tide-eel": {
+      "id": "creature.tide-eel",
+      "file": "game/selected-creatures/tide-eel.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 180,
+      "status": "static-source-cutout",
+      "floor": 3,
+      "selection": "A",
+      "source": "outputs/floors-2-5-concepts-20261024/images/tide-eel-A.jpg",
+      "sourceSha256": "76e2048f9c052a3b69614cafd96ea8774ce28d45ecfb0f7f21ce883f4fe4212c",
+      "sourceRect": null,
+      "sha256": "835e4b8991729f5c8f28ae5c746056d16e9e30d44e6396fb86d8ddb1c2b373e7"
+    },
+    "archive-knight": {
+      "id": "creature.archive-knight",
+      "file": "game/selected-creatures/archive-knight.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 215,
+      "status": "static-source-cutout",
+      "floor": 3,
+      "selection": "C",
+      "source": "outputs/floors-2-5-concepts-20261024/images/archive-knight-C.jpg",
+      "sourceSha256": "aa04c998156c0e0785a139dddb3c75c6d3e3550a479f717fa2a7e418570995e4",
+      "sourceRect": null,
+      "sha256": "781d4498084d9581de93cd02c05421e54569967758ac3a1d252e587e6337d043"
+    },
+    "pearl-leviathan": {
+      "id": "creature.pearl-leviathan",
+      "file": "game/selected-creatures/pearl-leviathan.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 300,
+      "status": "static-source-cutout",
+      "floor": 3,
+      "selection": "C",
+      "source": "outputs/floors-2-5-concepts-20261024/images/pearl-leviathan-C.jpg",
+      "sourceSha256": "7add21478aff2a48dfeb0a6afd69f371d972a190e05e105eb11eb0f396e96493",
+      "sourceRect": null,
+      "sha256": "1b433b668270d857c2a461ac973322c88a7ab765e335b386ec4595d4a5b28189"
+    },
+    "ash-imp": {
+      "id": "creature.ash-imp",
+      "file": "game/selected-creatures/ash-imp.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 180,
+      "status": "static-source-cutout",
+      "floor": 4,
+      "selection": "B",
+      "source": "outputs/floors-2-5-concepts-20261024/images/ash-imp-B.jpg",
+      "sourceSha256": "b8b92c8aeaacbbb964de88fa4d72523edbe4c0ef8e80b1e665c0ac5e33946bf1",
+      "sourceRect": null,
+      "sha256": "fb5e732f9578460adc0fbee32978d586cb6c3998ae1b5e29f57e748048d52547"
+    },
+    "ember-hound": {
+      "id": "creature.ember-hound",
+      "file": "game/selected-creatures/ember-hound.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 180,
+      "status": "static-source-cutout",
+      "floor": 4,
+      "selection": "A",
+      "source": "outputs/floors-2-5-concepts-20261024/images/ember-hound-A.jpg",
+      "sourceSha256": "82d63ed08001ad773fbc5d52006f58248238a121a936f00adf79088f4753d6a7",
+      "sourceRect": null,
+      "sha256": "94db365e0c692fe1bbc517baa4815e2e8aa977aa5cb984dd9e44adbff25f9920"
+    },
+    "rivet-beetle": {
+      "id": "creature.rivet-beetle",
+      "file": "game/selected-creatures/rivet-beetle.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 180,
+      "status": "static-source-cutout",
+      "floor": 4,
+      "selection": "A",
+      "source": "outputs/floors-2-5-concepts-20261024/images/rivet-beetle-A.jpg",
+      "sourceSha256": "03d9a48a29007dce2aa33357d952a1ae267b4a986d062459f689d55ceb77df17",
+      "sourceRect": null,
+      "sha256": "35ca2f31fe1569379bec173bb7ea53ba6057ba6a377d759519d1120c77778b5b"
+    },
+    "chain-bailiff": {
+      "id": "creature.chain-bailiff",
+      "file": "game/selected-creatures/chain-bailiff.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 215,
+      "status": "static-source-cutout",
+      "floor": 4,
+      "selection": "B",
+      "source": "outputs/floors-2-5-concepts-20261024/images/chain-bailiff-B.jpg",
+      "sourceSha256": "cc2a9d90642f8b84e6ddea18998cfcae6ec7400fd805e120a57981b86e08df47",
+      "sourceRect": null,
+      "sha256": "922ea0e89b03d311a6fde7fc890348a728f5bb40b7a1e9efc70399d9ef5002af"
+    },
+    "cinder-titan": {
+      "id": "creature.cinder-titan",
+      "file": "game/selected-creatures/cinder-titan.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 300,
+      "status": "static-source-cutout",
+      "floor": 4,
+      "selection": "C",
+      "source": "outputs/floors-2-5-concepts-20261024/images/cinder-titan-C.jpg",
+      "sourceSha256": "24f90b152bf9843f514e6b58caed9a63adf932f9ea885f44a2ad958023891c20",
+      "sourceRect": null,
+      "sha256": "458b0e0e0e1e80e4a3735740697db255a48e31f5d88871195bf3956d77f0fcb0"
+    },
+    "cloud-stepper": {
+      "id": "creature.cloud-stepper",
+      "file": "game/selected-creatures/cloud-stepper.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 180,
+      "status": "static-source-cutout",
+      "floor": 5,
+      "selection": "C",
+      "source": "outputs/floors-2-5-concepts-20261024/images/cloud-stepper-C.jpg",
+      "sourceSha256": "ab2598beb3507cd698dc4a46ae1931bb23a6480d7abae2465ed676cddde225dc",
+      "sourceRect": null,
+      "sha256": "cf6ba53b9de78c1a2e69c92eb36bf5205691c6b5c37bd7d487270f603435a8c0"
+    },
+    "gust-spirit": {
+      "id": "creature.gust-spirit",
+      "file": "game/selected-creatures/gust-spirit.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 180,
+      "status": "static-source-cutout",
+      "floor": 5,
+      "selection": "A",
+      "source": "outputs/floors-2-5-concepts-20261024/images/gust-spirit-A.jpg",
+      "sourceSha256": "3006b37a4fe39dc7e6332e88e1b9a06a6e92e793592aeaab503ed9d0e4aa7611",
+      "sourceRect": null,
+      "sha256": "73afa7f4a0372bce937c0492cabf208f8140877caab0f0b0c670e943fb29803e"
+    },
+    "paper-kite": {
+      "id": "creature.paper-kite",
+      "file": "game/selected-creatures/paper-kite.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 180,
+      "status": "static-source-cutout",
+      "floor": 5,
+      "selection": "B",
+      "source": "outputs/floors-2-5-concepts-20261024/images/paper-kite-B.jpg",
+      "sourceSha256": "1ba2c55ba40c8d16a57a437877992a606d1a997c668631e1d31bf2f0e8530e6d",
+      "sourceRect": null,
+      "sha256": "c2dd839afacdb0ade2a5d5e05ad3b4d54f5dad51998544f3549948fa70560339"
+    },
+    "windbell-sentinel": {
+      "id": "creature.windbell-sentinel",
+      "file": "game/selected-creatures/windbell-sentinel.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 215,
+      "status": "static-source-cutout",
+      "floor": 5,
+      "selection": "B",
+      "source": "outputs/floors-2-5-concepts-20261024/images/windbell-sentinel-B.jpg",
+      "sourceSha256": "c7342e0a73043b1f400ac2061181927d4b89cda1ae2b200a95c7ca7413c2c8df",
+      "sourceRect": null,
+      "sha256": "97d6ffd67d663751b30a1533a99b2f1c665485a44cbd3d9146c91a32d620b3bb"
+    },
+    "storm-crane": {
+      "id": "creature.storm-crane",
+      "file": "game/selected-creatures/storm-crane.png",
+      "cell": [
+        512,
+        384
+      ],
+      "anchor": [
+        0.5,
+        0.9375
+      ],
+      "frameCount": 1,
+      "authoredStates": [
+        "idle"
+      ],
+      "missingStates": [
+        "move",
+        "windup",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "width": 300,
+      "status": "static-source-cutout",
+      "floor": 5,
+      "selection": "A",
+      "source": "outputs/floors-2-5-concepts-20261024/images/storm-crane-A.jpg",
+      "sourceSha256": "ae6f1c548a88e3a8637bf769c7664751344cc168a09219f62548734f587a85d2",
+      "sourceRect": null,
+      "sha256": "150927bb56e534626174ac6f056adeb98ad8ae7697775ac3a88d93f47b2270aa"
+    },
+    "lantern-gnawer": {
+      "id": "enemy.dragon.lantern-gnawer",
+      "type": "monster",
+      "file": "game/enemies/lantern-gnawer.png",
+      "width": 128.0,
+      "height": 512,
+      "cell": [
+        256,
+        256
+      ],
+      "columns": 2,
+      "rows": 2,
+      "frameCount": 4,
+      "frameMs": [
+        180,
+        180,
+        700,
+        260
+      ],
+      "anchor": [
+        0.5,
+        0.9
+      ],
+      "scale": 0.5,
+      "facing": "right",
+      "blend": "source-over",
+      "sha256": "88a0dd295bd30cebb9cbbc3ef13ee000a022a47a481ba9621fac8966f778fd16",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-22",
+        "original": "docs/art-reference/stage-b-generated/lantern-gnawer-source.png",
+        "sha256": "b375dbb4159a26b702adbd50e1152710abf4e12d2183568bdad9d972bb470780",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          },
+          {
+            "file": "docs/art-reference/地牢怪物候选图-v1/F-东方龙脉山门-怪物阵容.png",
+            "sha256": "71aabc50e7950272e54a3fc6cb9523574ee04bee16db5810b7a61f4237ad8230"
+          }
+        ]
+      },
+      "states": {
+        "move": [
+          0,
+          1
+        ],
+        "windup": [
+          2
+        ],
+        "attack": [
+          3
+        ]
+      },
+      "status": "authored-poses",
+      "animation": {
+        "move": [
+          0,
+          1
+        ],
+        "windup": 2,
+        "attack": 3
+      }
+    },
+    "qilin": {
+      "id": "boss.dragon.ink-vein-qilin",
+      "type": "boss",
+      "file": "game/bosses/ink-vein-qilin.png",
+      "width": 288.0,
+      "height": 1024,
+      "cell": [
+        512,
+        512
+      ],
+      "columns": 3,
+      "rows": 2,
+      "frameCount": 6,
+      "frameMs": [
+        500,
+        500,
+        1000,
+        260,
+        1000,
+        260
+      ],
+      "anchor": [
+        0.5,
+        0.875
+      ],
+      "scale": 0.5625,
+      "facing": "right",
+      "blend": "source-over",
+      "sha256": "b193520ad63c047f074e9cba04420cfacc6e0a635c879a9c6c7dadd920e2a6f5",
+      "source": {
+        "tool": "image_gen",
+        "date": "2026-10-23",
+        "original": "docs/art-reference/floor1-generated/qilin-v2-source.png",
+        "sha256": "ef05ae0fedb822874de4b7926d0f0b9d6fd04188d68cb2efc622914cea6257dc",
+        "references": [
+          {
+            "file": "docs/art-reference/地牢地图候选图-v1/F-东方龙脉山门.png",
+            "sha256": "b56326798b9804fea6944f4cdb3fd2f471b9654e0b0a9eebbc670c03b8b1b955"
+          },
+          {
+            "file": "docs/art-reference/地牢怪物候选图-v1/F-东方龙脉山门-怪物阵容.png",
+            "sha256": "71aabc50e7950272e54a3fc6cb9523574ee04bee16db5810b7a61f4237ad8230"
+          }
+        ]
+      },
+      "states": {
+        "idle": [
+          0,
+          1
+        ],
+        "stampWindup": [
+          2
+        ],
+        "stampAttack": [
+          3
+        ],
+        "pagesWindup": [
+          4
+        ],
+        "pagesAttack": [
+          5
+        ]
+      },
+      "status": "authored-poses",
+      "animation": {
+        "move": [
+          0,
+          1
+        ],
+        "windups": {
+          "stamp": 2,
+          "pages": 4
+        },
+        "attacks": {
+          "stamp": 3,
+          "pages": 5
+        }
+      }
+    },
+    "vermillion-moth": {
+      "id": "enemy.dragon.vermillion-moth",
+      "type": "monster",
+      "file": "game/enemies/vermillion-moth.png",
+      "width": 184.32,
+      "height": 512,
+      "cell": [
+        256,
+        256
+      ],
+      "columns": 2,
+      "rows": 2,
+      "frameCount": 4,
+      "frameMs": [
+        180,
+        180,
+        600,
+        260
+      ],
+      "anchor": [
+        0.5,
+        0.8984375
+      ],
+      "scale": 0.72,
+      "facing": "right",
+      "blend": "source-over",
+      "sha256": "acb8840c9f7bdeec9d216a04706bf07377f2426ebefbadbb7c5a761c5d1f5f8c",
+      "source": {
+        "tool": "built-in image_gen; model version not exposed",
+        "date": "2026-10-24",
+        "original": "docs/art-reference/floor1-complete-20261024/vermillion-moth-source.png",
+        "sha256": "ede129de11f9965baa04ef9bfcee4848f7696300b40a30ff6d4fb1a802fc5651",
+        "references": [
+          {
+            "file": "docs/art-reference/floor1-complete-20261024/approved-roster.png",
+            "sha256": "71aabc50e7950272e54a3fc6cb9523574ee04bee16db5810b7a61f4237ad8230"
+          }
+        ]
+      },
+      "states": {
+        "move": [
+          0,
+          1
+        ],
+        "windup": [
+          2
+        ],
+        "attack": [
+          3
+        ]
+      },
+      "status": "authored-poses",
+      "animation": {
+        "move": [
+          0,
+          1
+        ],
+        "windup": 2,
+        "attack": 3
+      }
+    },
+    "gate-warden": {
+      "id": "enemy.dragon.gate-warden",
+      "type": "monster",
+      "file": "game/enemies/gate-warden.png",
+      "width": 217.6,
+      "height": 512,
+      "cell": [
+        256,
+        256
+      ],
+      "columns": 2,
+      "rows": 2,
+      "frameCount": 4,
+      "frameMs": [
+        180,
+        180,
+        700,
+        260
+      ],
+      "anchor": [
+        0.5,
+        0.8984375
+      ],
+      "scale": 0.85,
+      "facing": "right",
+      "blend": "source-over",
+      "sha256": "3f24891341b2369bab3d1dc657c56517a3504d333b328f174fed503a35eb2610",
+      "source": {
+        "tool": "built-in image_gen; model version not exposed",
+        "date": "2026-10-24",
+        "original": "docs/art-reference/floor1-complete-20261024/gate-warden-source.png",
+        "sha256": "451579c32b58f5657429af6bcba95230541ae5657f4050021567c3ac9fbe506c",
+        "references": [
+          {
+            "file": "docs/art-reference/floor1-complete-20261024/approved-roster.png",
+            "sha256": "71aabc50e7950272e54a3fc6cb9523574ee04bee16db5810b7a61f4237ad8230"
+          }
+        ]
+      },
+      "states": {
+        "move": [
+          0,
+          1
+        ],
+        "windup": [
+          2
+        ],
+        "attack": [
+          3
+        ]
+      },
+      "status": "authored-poses",
+      "animation": {
+        "move": [
+          0,
+          1
+        ],
+        "windup": 2,
+        "attack": 3
+      }
+    }
+  }
+}

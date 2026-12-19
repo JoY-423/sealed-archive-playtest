@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "dragon-corridor-v1",
+  "floorIndex": 0,
+  "status": "sample-extracted-from-approved-room-art",
+  "source": "game/rooms/dragon-first-background.png",
+  "sourceSha256": "4047ac8af75a49b0ffe5569d54b8230094e6ae87955a3c7db1ea9c87ec42f530",
+  "tileWorldSize": 256,
+  "assets": {
+    "floor": {
+      "file": "game/rooms/dragon-corridor-v1/floor-tile.png",
+      "width": 256,
+      "height": 256,
+      "sourceRect": [320, 300, 256, 256],
+      "sha256": "1ef704536c1504031c6e9910161e71056e76a092a392ef1201d55db4ff77b15a"
+    },
+    "wall": {
+      "file": "game/rooms/dragon-corridor-v1/wall-border.png",
+      "width": 300,
+      "height": 88,
+      "sourceRect": [320, 128, 300, 88],
+      "sha256": "d4be63c72482671d4368745d66d9142e78e577898cddc85e0a5b762ee4fa5a8b"
+    }
+  },
+  "knownDifferences": [
+    "The two corridor pieces are transparent-free crops from the existing first-room image, not newly painted modular artwork.",
+    "Door frame art remains the existing renderer asset and existing collision/door geometry is unchanged.",
+    "The corridor artwork is a first-floor sample; other floors retain their current renderer."
+  ]
+}
