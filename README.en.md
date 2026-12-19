@@ -2,7 +2,11 @@
 
 <h1 align="center">Sealed Archive · The Astrolabe Expedition</h1>
 
-<p align="center"><b>M0.18 Public Playtest</b>　|　2D action roguelike · 10 classes · 5 floors · Offline solo or 2–4 players on LAN</p>
+<p align="center"><b>M0.18 Public Playtest</b>　|　2D action roguelike · 10 classes · 5 floors</p>
+
+<h2 align="center"><a href="https://joy-423.github.io/sealed-archive-playtest/">▶ Play in your browser</a></h2>
+
+<p align="center">Solo · No installation or sign-in · Simplified Chinese UI<br>Pick a class and click <b>开启远征</b> (Start expedition). For 2–4 player co-op, download the LAN kit below.</p>
 
 <p align="center">
   <a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.0/sealed-archive-m0.18-playtest.zip"><b>Get the solo bundle</b></a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.0/sealed-archive-m0.18-solo.zip">Game only</a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.0/sealed-archive-m0.18-lan.zip">LAN co-op</a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.0/sealed-archive-m0.18-trailer-1080p60.mp4">Download the 40-second trailer</a>
@@ -21,7 +25,7 @@
 
 **You have three pieces of binding material left.** In the vault, a forbidden book offers to remember one move. Will you dodge into a counterattack to get your skill back sooner, or keep striking one enemy to detonate an ink seal? You can always close the book and save the material for your weapon.
 
-## Download and play
+## Offline solo and LAN co-op
 
 | Choose a build | Direct download | After extracting |
 | --- | --- | --- |
@@ -70,7 +74,12 @@ Approach the book in the vault as the Knight or Archer and press **E**. Each pla
 | 重读批注 · Reread | Land three separate basic attacks on the same enemy. The third detonates an ink seal. Switching targets or missing for three seconds resets the count. |
 | 合上禁书 · Close the book | Keep your material for the bindery or reinforcement. |
 
-Open `禁页试玩入口.html` in the extracted folder to compare both pages. On **seed 1**, head right for the book. On **seed 2**, go left to the vault, then return through the entrance and head right. Fixed runs leave companion progression unchanged. Open the game directly for a shuffled expedition.
+**Play a fixed route in your browser**
+
+- [Seed 1 · The vault is on your path](https://joy-423.github.io/sealed-archive-playtest/#seed=1) — take the right exit to reach the book.
+- [Seed 2 · A detour to the vault](https://joy-423.github.io/sealed-archive-playtest/#seed=2) — go left for the book, then return to the starting room and head right.
+
+See [both route maps](https://joy-423.github.io/sealed-archive-playtest/page-routes.html) or open `禁页试玩入口.html` in the full solo bundle. Fixed runs do not save companion progress. [Start a shuffled run](https://joy-423.github.io/sealed-archive-playtest/) to keep it.
 
 ## Controls and co-op
 

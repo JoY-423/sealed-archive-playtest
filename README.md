@@ -2,7 +2,11 @@
 
 <h1 align="center">封印档案馆 · 星盘远征</h1>
 
-<p align="center"><b>M0.18 公众试玩</b>　｜　像素动作地牢　·　十种职业　·　五层远征　·　单人离线 / 2–4 人局域网</p>
+<p align="center"><b>M0.18 公众试玩</b>　｜　像素动作地牢　·　十种职业　·　五层远征</p>
+
+<h2 align="center"><a href="https://joy-423.github.io/sealed-archive-playtest/">▶ 在线试玩</a></h2>
+
+<p align="center">单人网页版 · 无需安装或登录<br>选择职业后点「开启远征」。想和朋友一起玩，可下载下方的 2–4 人局域网包。</p>
 
 <p align="center">
   <a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.0/sealed-archive-m0.18-playtest.zip"><b>下载完整单人包</b></a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.0/sealed-archive-m0.18-solo.zip">只下游戏</a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.0/sealed-archive-m0.18-lan.zip">局域网合作</a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.0/sealed-archive-m0.18-trailer-1080p60.mp4">下载 40 秒预告片</a>
@@ -21,7 +25,7 @@
 
 **你只剩三份装订材料。** 密藏室的禁书愿意记住你的一招。借一页，让闪避后的反击加快技能恢复，还是让第三次命中引爆墨印？也可以合上书，留着材料去强化武器。
 
-## 下载试玩
+## 离线试玩与局域网合作
 
 | 想怎么玩 | 直接下载 | 解压后打开 |
 | --- | --- | --- |
@@ -70,7 +74,12 @@
 | 重读批注 | 连续三次普攻命中同一敌人，第三击在目标处引爆墨印。换目标或连续 3 秒未命中会清零。 |
 | 合上禁书 | 保留材料，在装订台或加固时再用。 |
 
-打开包内的 `禁页试玩入口.html`，可以在同一路线试两种打法。**种子 1** 出门向右就能借书。**种子 2** 先向左进密藏室，再原路返回向右探索。固定路线不会写入伙伴成长。直接打开游戏即可开始随机远征。
+**点下方链接，可在浏览器里反复挑战同一条路线。**
+
+- [种子 1 · 必经密藏](https://joy-423.github.io/sealed-archive-playtest/#seed=1)　从起点向右走，第一间就是密藏室。
+- [种子 2 · 支线密藏](https://joy-423.github.io/sealed-archive-playtest/#seed=2)　先向左借书，回到起点后再向右探索。
+
+可[查看两张路线图](https://joy-423.github.io/sealed-archive-playtest/page-routes.html)，也可打开完整单人包里的 `禁页试玩入口.html`。固定路线不会写入伙伴成长。想保留成长，请玩[随机远征](https://joy-423.github.io/sealed-archive-playtest/)。
 
 ## 操作与联机
 
