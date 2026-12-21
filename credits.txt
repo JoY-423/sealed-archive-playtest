@@ -1,4 +1,4 @@
-封印档案馆 · 星盘远征   /   The Sealed Archive    M0.18
+封印档案馆 · 星盘远征   /   The Sealed Archive    M0.18.1
 https://github.com/JoY-423/sealed-archive-playtest
 
 代码按 MIT 许可发布，图像、字体及配乐的权利另计。项目方提供四首 Google Flow Music 曲目《未启之卷》《封页微光》《墨迹暴走》《禁书守卫》。本网页用于试玩。请勿据此推定素材可单独商用或再授权。
