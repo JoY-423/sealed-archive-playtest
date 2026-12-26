@@ -1,7 +1,32 @@
-封印档案馆 · 星盘远征   /   The Sealed Archive    M0.18.1
+封印档案馆 · 星盘远征   /   The Sealed Archive    M0.19.0
 https://github.com/JoY-423/sealed-archive-playtest
 
 代码按 MIT 许可发布，图像、字体及配乐的权利另计。项目方提供四首 Google Flow Music 曲目《未启之卷》《封页微光》《墨迹暴走》《禁书守卫》。本网页用于试玩。请勿据此推定素材可单独商用或再授权。
+
+Game Workshop · https://github.com/95276657ccc/game-workshop
+
+MIT License
+
+Copyright (c) 2026 CYX (95276657ccc)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
 
 Game code
 
