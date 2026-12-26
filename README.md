@@ -2,29 +2,29 @@
 
 <h1 align="center">封印档案馆 · 星盘远征</h1>
 
-<p align="center"><b>M0.18.1 公众试玩</b>　｜　像素动作地牢　·　十种职业　·　五层远征</p>
+<p align="center"><b>M0.19.0 公众试玩</b>　｜　像素动作地牢　·　十七种职业　·　五层远征</p>
 
 <h2 align="center"><a href="https://joy-423.github.io/sealed-archive-playtest/">▶ 在线试玩</a></h2>
 
 <p align="center">单人网页版 · 无需安装或登录<br>选择职业后点「开启远征」。想和朋友一起玩，可下载下方的 2–4 人局域网包。</p>
 
-<p align="center"><a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/sealed-archive-m0.18.1-solo.zip"><b>下载离线版</b></a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/sealed-archive-m0.18.1-playtest.zip">游戏与图文手册</a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/sealed-archive-m0.18.1-lan.zip">局域网合作</a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/sealed-archive-m0.18.1-trailer-1080p60.mp4">40 秒预告</a></p>
+<p align="center"><a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-solo.zip"><b>下载离线版</b></a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-playtest.zip">游戏与图文手册</a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-lan.zip">局域网合作</a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-skills.mp4">技能动作演示</a></p>
 
-<p align="center"><a href="media/qilin.jpg"><img src="media/qilin.jpg" width="850" alt="夜哨枪手在山门释放电弧，迎战第三幕的墨脉麒麟"></a></p>
+![兽灵行者发动虎扑，命中墨脉麒麟](media/tiger.png)
 
-**山门第三幕，墨脉麒麟已经追到了掩体背后。** 把闪避留到火线亮起，横线出现时向上或向下切出，再回身开火。[用枪手挑战这条路线](https://joy-423.github.io/sealed-archive-playtest/#seed=2)，先过海底和熔炉，第三层就是山门。
+**在虎扑起跳前瞄准。** 兽灵行者按下 R 时锁定方向，0.95 秒后在第 12 帧扑中目标。预判敌人的走位，让落点覆盖整群怪，避开沿途的掩体。
 
-## M0.18.1 更新了什么
+## M0.19.0 更新了什么
 
-- **五位首领各有追法。** 修复了部分首领在障碍物上出生、贴墙停步或只在出招时移动的问题。麒麟会绕开掩体，炉心巨人会寻找冲锋路线，仙鹤在两次折跃间盘旋。
-- **敌人会变换距离。** 14 种普通怪和 5 种精英有了不同的走位。提灯啃页兽咬完跳开，藤壶书蟹横移换钳。看到它们退后，可以先找下一次出手的位置。
-- **从地形读出打法。** 山门让出中路，熔炉留出斜向冲锋道，风廊围绕星盘展开。五处场景更新了掩体、地纹与攻击预警。
+- **17 个职业全部可选。** 织音师用 Q 打出三束穿透声波，用「终章交响」减速周围敌人、治疗队友。
+- **打满能量再按 R。** 造成或承受伤害都能充能，可以把能量留到下一间。每个职业按自己的发力帧判定命中，挥空也会消耗能量。
+- **看清敌人的起手。** 14 种普通怪、5 种精英和 5 位首领换上精绘立绘，保留招式预警。[观看全职业 Q 和 R 演示](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-skills.mp4)
 
-| 海底书库 · 在沉船之间拉开距离 | 熔炉精英 · 等横向预警过去再冲锋 |
+| 选择探险者 | 织音师在风廊释放大招 |
 | :---: | :---: |
-| [![枪手在海底迎战书蟹和水母](media/reef.jpg)](media/reef.jpg) | [![骑士在熔炉精英房迎击敌群](media/furnace.jpg)](media/furnace.jpg) |
+| [![Roster](media/roster.png)](media/roster.png) | [![Violinist](media/violin.png)](media/violin.png) |
 
-本页 **9 张截图** 均来自 M0.18.1 浏览器实战，点击可查看 1440 × 900 原图。
+以上三张图来自 v0.19.0 实战测试。下方首领攻略保留了 v0.18.1 的机制截图。
 
 <details>
 <summary><b>展开五位守层者的实战图与应对提示</b>　含首领机制剧透</summary>
@@ -46,13 +46,13 @@
 
 | 想怎么玩 | 直接下载 | 解压后打开 |
 | --- | --- | --- |
-| 第一次玩，含预告、职业手册和固定路线 | [完整单人包 · 196.05 MB](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/sealed-archive-m0.18.1-playtest.zip) | `开始试玩.html` |
-| 只想离线玩，保留全部游戏内容 | [单人离线包 · 108.83 MB](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/sealed-archive-m0.18.1-solo.zip) | `sealed-archive.html` |
-| 约朋友一起闯关 | [局域网包 · 109.53 MB](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/sealed-archive-m0.18.1-lan.zip) | 主机运行 `启动局域网.cmd` 或 `node server.cjs` |
+| 第一次玩，含动作演示、职业手册和固定路线 | [完整单人包 · 106.27 MB](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-playtest.zip) | `开始试玩.html` |
+| 只想离线玩，保留全部游戏内容 | [单人离线包 · 89.50 MB](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-solo.zip) | `sealed-archive.html` |
+| 约朋友一起闯关 | [局域网包 · 88.51 MB](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-lan.zip) | 主机运行 `启动局域网.cmd` 或 `node server.cjs` |
 
 请**完整解压**后用桌面版 Chrome 或 Edge 打开。单人版无需安装 Node.js。若页面显示代码，右键文件，选择用浏览器打开。请使用上表中的试玩包，GitHub 自动生成的 Source code 压缩包不包含可运行游戏。
 
-[全部发布文件](https://github.com/JoY-423/sealed-archive-playtest/releases/tag/v0.18.1)　·　[SHA-256 校验值](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/SHA256SUMS.txt)　·　[预告片原尺寸封面](media/cover.jpg)
+[全部发布文件](https://github.com/JoY-423/sealed-archive-playtest/releases/tag/v0.19.0)　·　[SHA-256 校验值](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/SHA256SUMS.txt)　·　[预告片原尺寸封面](media/cover.jpg)
 
 ## 第一次远征
 
@@ -75,7 +75,7 @@
 - [种子 1 · 必经密藏](https://joy-423.github.io/sealed-archive-playtest/#seed=1)　从起点向右走，第一间就是密藏室。
 - [种子 2 · 支线密藏](https://joy-423.github.io/sealed-archive-playtest/#seed=2)　先向左借书，回到起点后再向右探索。
 
-可[查看两张路线图](https://joy-423.github.io/sealed-archive-playtest/page-routes.html)，也可打开完整单人包里的 `禁页试玩入口.html`。固定路线不会写入伙伴成长。想保留成长，请玩[随机远征](https://joy-423.github.io/sealed-archive-playtest/)。
+可[查看两张路线图](https://joy-423.github.io/sealed-archive-playtest/page-routes.html)，也可打开完整单人包里的 `固定路线.html`。固定路线不会写入伙伴成长。想保留成长，请玩[随机远征](https://joy-423.github.io/sealed-archive-playtest/)。
 
 ## 操作与联机
 
@@ -84,6 +84,7 @@
 | 移动 / 闪避 | WASD 或方向键 / Shift |
 | 自动瞄准普攻 / 手动瞄准普攻 | J / 鼠标左键 |
 | 职业技能 | Q 或鼠标右键 |
+| 满能释放大招 | R 或触屏大招键 |
 | 交互 / 连接廊钩索 / 搭建掩体 | E / F / B |
 | 地图 / 单人暂停 | Tab 或 M / Esc |
 
@@ -104,8 +105,10 @@
 
 ## 试玩说明
 
-游戏界面为简体中文。桌面浏览器是本次试玩的主要平台。本版做过本机联机协议测试，尚未复测两台实体设备或手机触屏。
+游戏界面为简体中文。已在桌面 Chrome 实测，另用 844 × 390 视口模拟触控，在同一台电脑上验证四人房间同步。尚未用实体手机或多台设备联机验收。
 
 如遇问题，请在 [Issues](https://github.com/JoY-423/sealed-archive-playtest/issues) 写下职业、随机或固定路线、所在房间、浏览器和复现步骤。截图请先遮住个人信息与局域网地址。
 
 试玩包内含游戏代码的 MIT 许可、PixelFX 授权与署名。四首游戏配乐由项目方通过 Google Flow Music 制作并提供。美术、音乐和宣传片的使用权另计。
+
+技能特效和音效制作使用了 CYX 的 [Game Workshop](https://github.com/95276657ccc/game-workshop) 工具。下载包的 credits.txt 收录 MIT 许可和署名。

@@ -2,29 +2,29 @@
 
 <h1 align="center">Sealed Archive · The Astrolabe Expedition</h1>
 
-<p align="center"><b>M0.18.1 Public Playtest</b>　|　2D action roguelike · 10 classes · 5 floors</p>
+<p align="center"><b>M0.19.0 Public Playtest</b>　|　2D action roguelike · 17 classes · 5 floors</p>
 
 <h2 align="center"><a href="https://joy-423.github.io/sealed-archive-playtest/">▶ Play in your browser</a></h2>
 
 <p align="center">Solo · No installation or sign-in · Simplified Chinese UI<br>Pick a class and click <b>开启远征</b> (Start expedition). For 2–4 player co-op, download the LAN kit below.</p>
 
-<p align="center"><a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/sealed-archive-m0.18.1-solo.zip"><b>Download solo</b></a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/sealed-archive-m0.18.1-playtest.zip">Game and illustrated guide</a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/sealed-archive-m0.18.1-lan.zip">LAN co-op</a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/sealed-archive-m0.18.1-trailer-1080p60.mp4">40-second trailer</a></p>
+<p align="center"><a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-solo.zip"><b>Download solo</b></a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-playtest.zip">Game and illustrated guide</a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-lan.zip">LAN co-op</a>　 · 　<a href="https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-skills.mp4">Skills video</a></p>
 
-<p align="center"><a href="media/qilin.jpg"><img src="media/qilin.jpg" width="850" alt="The Nightwatch Gunner fires an arc at the Ink-Vein Qilin in its third phase"></a></p>
+![The Beastwalker hits the Qilin](media/tiger.png)
 
-**The Ink-Vein Qilin has rounded your cover.** Save your dodge for the horizontal fire lane, cut up or down, then turn and shoot. [Try the Gunner on this route](https://joy-423.github.io/sealed-archive-playtest/#seed=2). The archive beneath the sea and the foundry lead to the mountain gate on floor three.
+**Aim before the tiger leaps.** Press R to lock direction. The Beastwalker strikes on frame 12, 0.95 seconds later. Lead moving enemies and keep the landing zone clear of cover.
 
-## New in M0.18.1
+## New in M0.19.0
 
-- **Five ways to give chase.** Fixed bosses spawning inside obstacles, sticking to walls or moving only during special attacks. The Qilin flanks cover, the Cinder Titan lines up charges and the Storm Crane circles between blinks.
-- **Read the next move.** The 14 regular foes and 5 elites use different movement patterns. A lantern gnawer hops back after a bite. A barnacle crab sidesteps to attack with the other claw.
-- **Fight around the terrain.** The mountain gate has an open center, the foundry has diagonal charge lanes and the sky court opens around an astrolabe. Look for new cover, floor details and attack warnings in each realm.
+- **Pick one of 17 heroes.** The Violinist fires three piercing sound waves with Q. Her ultimate slows enemies and heals nearby allies.
+- **Charge R in combat.** Deal or take damage to build charge. Save it for the next room or spend it now. Each hero checks targets on a different impact frame.
+- **Watch the tell.** 14 regular foes, 5 elites and 5 bosses have new portraits. [Watch all Q and R animations](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-skills.mp4)
 
-| Undersea archive · Keep your distance | Foundry elite · Wait out the marked lane |
+| Choose your hero | Violinist in the Wind Gallery |
 | :---: | :---: |
-| [![A Gunner fights in the gaps between shipwrecks](media/reef.jpg)](media/reef.jpg) | [![A Knight faces an elite in the foundry](media/furnace.jpg)](media/furnace.jpg) |
+| [![Roster](media/roster.png)](media/roster.png) | [![Violinist](media/violin.png)](media/violin.png) |
 
-All **nine screenshots** come from M0.18.1 browser runs. Click any image for the full 1440 × 900 frame.
+The three images above show v0.19.0. The boss guide below keeps its v0.18.1 screenshots.
 
 <details>
 <summary><b>See all five bosses and how to fight them</b> · Encounter spoilers</summary>
@@ -46,13 +46,13 @@ All **nine screenshots** come from M0.18.1 browser runs. Click any image for the
 
 | Choose a build | Direct download | After extracting |
 | --- | --- | --- |
-| Solo game, trailer, class guide and two fixed routes | [Solo bundle · 196.05 MB](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/sealed-archive-m0.18.1-playtest.zip) | Open `开始试玩.html` |
-| The same offline game without the trailer and guide | [Game only · 108.83 MB](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/sealed-archive-m0.18.1-solo.zip) | Open `sealed-archive.html` |
-| Play with friends on a local network | [LAN kit · 109.53 MB](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/sealed-archive-m0.18.1-lan.zip) | Host runs `启动局域网.cmd` or `node server.cjs` |
+| Solo game, skill showcase, class guide and two fixed routes | [Solo bundle · 106.27 MB](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-playtest.zip) | Open `开始试玩.html` |
+| The same offline game without the skill showcase and guide | [Game only · 89.50 MB](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-solo.zip) | Open `sealed-archive.html` |
+| Play with friends on a local network | [LAN kit · 88.51 MB](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/sealed-archive-m0.19.0-lan.zip) | Host runs `启动局域网.cmd` or `node server.cjs` |
 
 **The game UI is in Simplified Chinese.** Extract the entire ZIP before opening the HTML in desktop Chrome or Edge. Solo play needs no installation. If you see code, right-click the HTML and choose your browser under **Open with**. Use one of the downloads above. GitHub’s automatic “Source code” archives contain the showcase files only.
 
-[All release files](https://github.com/JoY-423/sealed-archive-playtest/releases/tag/v0.18.1)　·　[SHA-256 checksums](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.18.1/SHA256SUMS.txt)　·　[Full-size poster](media/cover.jpg)
+[All release files](https://github.com/JoY-423/sealed-archive-playtest/releases/tag/v0.19.0)　·　[SHA-256 checksums](https://github.com/JoY-423/sealed-archive-playtest/releases/download/v0.19.0/SHA256SUMS.txt)　·　[Full-size poster](media/cover.jpg)
 
 ## Your first expedition
 
@@ -75,7 +75,7 @@ Approach the book in the vault as the Knight or Archer and press **E**. Each pla
 - [Seed 1 · The vault is on your path](https://joy-423.github.io/sealed-archive-playtest/#seed=1) — take the right exit to reach the book.
 - [Seed 2 · A detour to the vault](https://joy-423.github.io/sealed-archive-playtest/#seed=2) — go left for the book, then return to the starting room and head right.
 
-See [both route maps](https://joy-423.github.io/sealed-archive-playtest/page-routes.html) or open `禁页试玩入口.html` in the full solo bundle. Fixed runs do not save companion progress. [Start a shuffled run](https://joy-423.github.io/sealed-archive-playtest/) to keep it.
+See [both route maps](https://joy-423.github.io/sealed-archive-playtest/page-routes.html) or open `固定路线.html` in the full solo bundle. Fixed runs do not save companion progress. [Start a shuffled run](https://joy-423.github.io/sealed-archive-playtest/) to keep it.
 
 ## Controls and co-op
 
@@ -84,6 +84,7 @@ See [both route maps](https://joy-423.github.io/sealed-archive-playtest/page-rou
 | Move / dodge | WASD or arrows / Shift |
 | Auto-aim attack / manual attack | J / left click |
 | Class skill | Q or right click |
+| Ultimate at full charge | R or tap the R button |
 | Interact / grapple in a corridor / build cover | E / F / B |
 | Map / pause solo play | Tab or M / Esc |
 
@@ -104,8 +105,10 @@ See [both route maps](https://joy-423.github.io/sealed-archive-playtest/page-rou
 
 ## About this playtest
 
-Desktop browsers are the primary target. We tested the LAN protocol on one computer. Play across separate devices and phone touch controls still need testing.
+We tested desktop Chrome, simulated touch input at 844 × 390, and a four-player room on one computer. Physical phones and a multi-device LAN have yet to be tested.
 
 [Report a problem](https://github.com/JoY-423/sealed-archive-playtest/issues) with your class, route or seed, room, browser and steps to reproduce it. Please hide personal information and network addresses in screenshots.
 
 The downloads include the MIT license for the game code and the PixelFX license and credits. The project owner supplied four tracks created with Google Flow Music. Artwork, music and trailer rights are separate.
+
+Skill effects and sound tools include work from [Game Workshop](https://github.com/95276657ccc/game-workshop) by CYX. See credits.txt for the MIT license.
